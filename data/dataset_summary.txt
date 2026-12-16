@@ -1,0 +1,32 @@
+DATASET SUMMARY (for Section III-A and Table I)
+Raw data: 46 races, 25 drivers, 51024 laps
+Wet races removed (7): 2023_06, 2023_12, 2023_13, 2024_09, 2024_10, 2024_12, 2024_21
+
+                                                  Filter  Laps removed
+                                       First lap of race           912
+                                    No lap time recorded           229
+                               Pit-entry or pit-exit lap          3175
+                          Safety car, VSC or yellow flag          3145
+                         Inaccurate timing (FastF1 flag)            15
+                              Deleted lap (track limits)           640
+                      Wet race (inters/wets or rainfall)          6597
+                                   Non-dry tyre compound            35
+                Outlier (> 7% slower than driver median)            75
+        Previous lap not clean (lag features unreliable)          2946
+Missing feature value (telemetry, weather or qualifying)            75
+                                          Laps remaining         33180
+
+Final dataset: 33180 laps, 39 races, 25 drivers
+  2023 (train): 15632 laps, 19 races
+  2024 (test):  17548 laps, 20 races
+
+Laps per compound:
+Compound
+HARD      19621
+MEDIUM    11186
+SOFT       2373
+
+Lap time (s): count    33180.000 | mean        89.059 | std         10.199 | min         67.719 | 25%         81.580 | 50%         87.926 | 75%         97.826 | max        114.753
+
+Absolute features (21): LapNumber, LapsRemaining, RaceProgress, Compound, TyreLife, Stint, FreshTyre, PrevLapTime, Prev3CleanMean, PrevLapPctOfQuali, QualiBest_s, TrackTemp, AirTemp, Humidity, prev_tel_speed_mean, prev_tel_speed_max, prev_tel_rpm_mean, prev_tel_full_throttle_pct, prev_tel_brake_pct, prev_tel_gear_changes, prev_tel_drs_open_pct
+Relative features added (9): PrevVsPrev3, TrackTempChange, prev_rel_tel_speed_mean, prev_rel_tel_speed_max, prev_rel_tel_rpm_mean, prev_rel_tel_full_throttle_pct, prev_rel_tel_brake_pct, prev_rel_tel_gear_changes, prev_rel_tel_drs_open_pct

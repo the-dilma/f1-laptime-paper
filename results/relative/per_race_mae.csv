@@ -1,0 +1,21 @@
+EventName,Naive baseline,Linear regression,Random forest,XGBoost,XGBoost without telemetry,laps
+Abu Dhabi Grand Prix,0.2991,0.2972,0.2869,0.2873,0.2889,777
+Bahrain Grand Prix,0.3099,0.303,0.2873,0.2878,0.2923,899
+Austrian Grand Prix,0.3163,0.318,0.2902,0.2914,0.2914,1133
+Miami Grand Prix,0.315,0.308,0.2915,0.2945,0.2945,833
+Chinese Grand Prix,0.301,0.3192,0.2975,0.3024,0.3058,675
+Australian Grand Prix,0.3603,0.3415,0.3093,0.309,0.3066,783
+Belgian Grand Prix,0.3304,0.3376,0.3122,0.3276,0.3375,649
+Dutch Grand Prix,0.3671,0.3614,0.3275,0.3419,0.3671,1234
+Italian Grand Prix,0.3681,0.3493,0.3292,0.3292,0.3352,853
+Qatar Grand Prix,0.3423,0.3393,0.3367,0.3247,0.3299,600
+Mexico City Grand Prix,0.376,0.36,0.3395,0.3386,0.3367,1002
+Saudi Arabian Grand Prix,0.3851,0.3838,0.3404,0.3421,0.3477,730
+United States Grand Prix,0.3766,0.358,0.3439,0.3506,0.3528,752
+Emilia Romagna Grand Prix,0.4093,0.3999,0.356,0.3579,0.3631,1097
+Hungarian Grand Prix,0.4012,0.405,0.3828,0.3886,0.401,1145
+Singapore Grand Prix,0.4412,0.4225,0.3876,0.389,0.3902,1047
+Azerbaijan Grand Prix,0.4289,0.4142,0.3924,0.3928,0.4022,798
+Japanese Grand Prix,0.4442,0.4559,0.4091,0.4071,0.417,676
+Las Vegas Grand Prix,0.4699,0.4793,0.4623,0.4698,0.4789,752
+Monaco Grand Prix,0.6238,0.6023,0.5978,0.5981,0.5957,1113

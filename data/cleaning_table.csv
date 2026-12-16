@@ -1,0 +1,13 @@
+Filter,Laps removed
+First lap of race,912
+No lap time recorded,229
+Pit-entry or pit-exit lap,3175
+"Safety car, VSC or yellow flag",3145
+Inaccurate timing (FastF1 flag),15
+Deleted lap (track limits),640
+Wet race (inters/wets or rainfall),6597
+Non-dry tyre compound,35
+Outlier (> 7% slower than driver median),75
+Previous lap not clean (lag features unreliable),2946
+"Missing feature value (telemetry, weather or qualifying)",75
+Laps remaining,33180

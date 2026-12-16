@@ -1,0 +1,3 @@
+Feature set,Naive baseline CV MAE,Linear regression CV MAE
+absolute,0.3574,0.4067
+relative,0.3574,0.3554

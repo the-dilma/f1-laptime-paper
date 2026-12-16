@@ -1,0 +1,15 @@
+# Python environment (machine-specific, very large)
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# F1 data downloaded with an F1 TV account - do not share
+f1_cache/
+data/raw/
+data/laps_raw.csv
+data/laps_model.csv
+data/collect_log.txt
+
+# Paper drafts (shared separately)
+paper/

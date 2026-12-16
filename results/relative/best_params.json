@@ -1,0 +1,16 @@
+{
+  "Random forest": {
+    "n_estimators": 400,
+    "min_samples_leaf": 20,
+    "max_features": 0.33,
+    "max_depth": null
+  },
+  "XGBoost": {
+    "subsample": 1.0,
+    "n_estimators": 300,
+    "min_child_weight": 10,
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "colsample_bytree": 1.0
+  }
+}

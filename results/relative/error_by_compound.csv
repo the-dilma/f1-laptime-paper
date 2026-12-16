@@ -1,0 +1,4 @@
+Compound,Naive baseline,Linear regression,Random forest,XGBoost,laps
+SOFT,0.465,0.4644,0.4377,0.4374,769
+MEDIUM,0.36,0.3584,0.3361,0.3422,5891
+HARD,0.3974,0.3881,0.3631,0.3643,10888

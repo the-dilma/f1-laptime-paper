@@ -1,0 +1,7 @@
+Model,MAE (s),RMSE (s),R2 (lap time),R2 (lap-time change),Train time (s),MAE vs naive (%)
+Naive baseline,0.3878,0.6407,0.9963,-0.0001,0.0,0.0
+Mean of last 3 laps,0.4002,0.6206,0.9965,0.0617,0.0,-3.1991
+Linear regression,0.3815,0.6033,0.9967,0.1133,0.0145,1.6361
+Random forest,0.3573,0.5749,0.997,0.1949,1.838,7.8671
+XGBoost,0.3601,0.5763,0.997,0.191,0.1758,7.1532
+XGBoost without telemetry,0.3655,0.5839,0.9969,0.1693,0.1451,5.7553
