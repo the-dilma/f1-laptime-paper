@@ -1,6 +1,6 @@
 # F1 Lap-Time Prediction with Machine Learning
 
-Code for the paper **"Relative Features Matter: A Comparative Study of Machine Learning Models for Formula 1 Lap-Time Prediction Using Telemetry Data"** (in preparation for SCSE 2027).
+Code for the paper **"Relative Features Matter: A Comparative Study of Machine Learning Models for Formula 1 Lap-Time Prediction Using Telemetry Data"** 
 
 The project predicts a driver's **next race lap time** from information available before the lap starts, and compares linear regression, random forest and XGBoost against a naive "same as the previous lap" baseline. Models are trained on the 2023 season and tested on the unseen 2024 season.
 
